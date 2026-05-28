@@ -1,0 +1,141 @@
+<!doctype html>
+<html class="no-js">
+    
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="description" content="">
+        <meta name="keywords" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>{lang yinxingfei_zzza:sj_lang26} - Powered by Discuz!</title>
+        <link rel="stylesheet" href="source/plugin/yinxingfei_zzza/template/touch/css/amazeui.min.css">
+        <link rel="stylesheet" href="source/plugin/yinxingfei_zzza/template/touch/css/app.css"></head>
+		<link rel="stylesheet" href="source/plugin/yinxingfei_zzza/template/touch/css/jquery.slotmachine.min.css"></head>
+    <body>
+        <header data-am-widget="header" class="am-header am-header-default am-header-fixed">
+            <div class="am-header-left am-header-nav">
+                <a href="plugin.php?id=yinxingfei_zzza:yinxingfei_zzza_hall">
+                    <img class="am-header-icon-custom" src="data:image/svg+xml;charset&#x3D;utf-8,&lt;svg xmlns&#x3D;&quot;http://www.w3.org/2000/svg&quot; viewBox&#x3D;&quot;0 0 12 20&quot;&gt;&lt;path d&#x3D;&quot;M10,0l2,2l-8,8l8,8l-2,2L0,10L10,0z&quot; fill&#x3D;&quot;%23fff&quot;/&gt;&lt;/svg&gt;" alt="" /></a>
+            </div>
+            <h1 class="am-header-title">
+				{lang yinxingfei_zzza:sj_lang26}
+			</h1>
+        </header>
+		<div class="mobile_zzza_zp">
+			<div class="mobile_zzza_zp_main">
+				<div class="mobile_zzza_zp_top"></div>
+				<div class="mobile_zzza_zp_mid"></div>
+				<ul class="mobile_zzza_zp_num">
+					<li id="machine1">
+						<i class="zp_num_0"></i>
+						<i class="zp_num_1"></i>
+						<i class="zp_num_2"></i>
+						<i class="zp_num_3"></i>
+						<i class="zp_num_4"></i>
+						<i class="zp_num_5"></i>
+						<i class="zp_num_6"></i>
+						<i class="zp_num_7"></i>
+						<i class="zp_num_8"></i>
+						<i class="zp_num_9"></i>
+					</li>
+					<li id="machine2">
+						<i class="zp_num_0"></i>
+						<i class="zp_num_1"></i>
+						<i class="zp_num_2"></i>
+						<i class="zp_num_3"></i>
+						<i class="zp_num_4"></i>
+						<i class="zp_num_5"></i>
+						<i class="zp_num_6"></i>
+						<i class="zp_num_7"></i>
+						<i class="zp_num_8"></i>
+						<i class="zp_num_9"></i>
+					</li>
+					<li id="machine3">
+						<i class="zp_num_0"></i>
+						<i class="zp_num_1"></i>
+						<i class="zp_num_2"></i>
+						<i class="zp_num_3"></i>
+						<i class="zp_num_4"></i>
+						<i class="zp_num_5"></i>
+						<i class="zp_num_6"></i>
+						<i class="zp_num_7"></i>
+						<i class="zp_num_8"></i>
+						<i class="zp_num_9"></i>
+					</li>
+				</ul>
+				<div class="mobile_zzza_zp_btn">
+					<a href="javascript:;" id="ranomizeButton"></a>
+				</div>
+				<div class="mobile_zzza_zp_notice">
+					<span>{lang yinxingfei_zzza:sj_lang27}<i id="machine1Result">0</i><i id="machine2Result">0</i><i id="machine3Result">0</i>{$zzza_jfmc}</span>
+				</div>
+			</div>
+		</div>
+		<form id="yinxingfei_zzza_form" action="plugin.php?id=yinxingfei_zzza:yinxingfei_zzza_post" method="post">
+			<input type="hidden" name="formhash" value="{FORMHASH}">
+		</form>
+		<script src="source/plugin/yinxingfei_zzza/template/touch/js/jquery.min.js" type="text/javascript"></script>
+		<script src="source/plugin/yinxingfei_zzza/template/touch/js/amazeui.min.js"></script>
+		<script src="source/plugin/yinxingfei_zzza/template/touch/js/jquery.slotmachine.min.js"></script>
+		<script>
+			var isBegin = false;
+			var zzarandomize = '{$num}';
+			var zzarandomizer = (zzarandomize+'').split('');
+			function onComplete(active){
+				switch(this.element[0].id){
+					case 'machine1':
+						$("#machine1Result").text(this.active);
+						break;
+					case 'machine2':
+						$("#machine2Result").text(this.active);
+						break;
+					case 'machine3':
+						$("#machine3Result").text(this.active);
+						break;
+				}
+			}
+			$(document).ready(function(){
+				
+				var machine1 = $("#machine1").slotMachine({
+					active	: 0,
+					delay	: 1000,
+					randomize : function () {return zzarandomizer[0];}
+				});
+
+				var machine2 = $("#machine2").slotMachine({
+					active	: 0,
+					delay	: 1000,
+					randomize : function () {return zzarandomizer[1];}
+				});
+
+				var machine3 = $("#machine3").slotMachine({
+					active	: 0,
+					delay	: 1000,
+					randomize : function () {return zzarandomizer[2];}
+				});
+				$("#ranomizeButton").click(function(){
+					if(isBegin) return false;
+					isBegin = true;
+					machine1.shuffle(5, onComplete);
+					setTimeout(function(){
+						machine2.shuffle(5, onComplete);
+					}, 100);
+					setTimeout(function(){
+						machine3.shuffle(5, onComplete);
+					}, 200);
+					setTimeout(function(){
+						document.getElementById('yinxingfei_zzza_form').submit();
+					}, 7000);
+				})
+			});
+		</script>
+		<footer data-am-widget="footer"
+          class="am-footer am-footer-default"
+           data-am-footer="{  }">
+    <div class="am-footer-miscs ">
+        <p>&copy; Comsenz Inc.</p>
+    </div>
+  </footer>
+    </body>
+
+</html>

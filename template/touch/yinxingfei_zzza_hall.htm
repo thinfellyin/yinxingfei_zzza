@@ -1,0 +1,229 @@
+<!doctype html>
+<html class="no-js">
+    
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="description" content="">
+        <meta name="keywords" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>{lang yinxingfei_zzza:sj_lang02} - Powered by Discuz!</title>
+        <link rel="stylesheet" href="source/plugin/yinxingfei_zzza/template/touch/css/amazeui.min.css">
+        <link rel="stylesheet" href="source/plugin/yinxingfei_zzza/template/touch/css/app.css"></head>
+    
+    <body>
+        <header data-am-widget="header" class="am-header am-header-default am-header-fixed">
+            <div class="am-header-left am-header-nav">
+                <a href="forum.php">
+                    <img class="am-header-icon-custom" src="data:image/svg+xml;charset&#x3D;utf-8,&lt;svg xmlns&#x3D;&quot;http://www.w3.org/2000/svg&quot; viewBox&#x3D;&quot;0 0 12 20&quot;&gt;&lt;path d&#x3D;&quot;M10,0l2,2l-8,8l8,8l-2,2L0,10L10,0z&quot; fill&#x3D;&quot;%23fff&quot;/&gt;&lt;/svg&gt;" alt="" /></a>
+            </div>
+            <h1 class="am-header-title">
+				{lang yinxingfei_zzza:sj_lang02}
+			</h1>
+            <div class="am-header-right am-header-nav" data-am-dropdown>
+                <a href="javascript:;" class="am-dropdown-toggle" data-am-dropdown-toggle>
+                    <span class="am-header-nav-title">{lang yinxingfei_zzza:sj_lang03}</span>
+                    <i class="am-header-icon am-icon-bars"></i>
+                </a>
+                <ul class="am-dropdown-content">
+                    <li class="am-dropdown-header">{lang yinxingfei_zzza:sj_lang04}</li>
+                    <li {if $zzza_typeid == 'today'}class="am-active"{/if}>
+                        <a href="plugin.php?id=yinxingfei_zzza:yinxingfei_zzza_hall">{lang yinxingfei_zzza:sj_lang05}</a>
+					</li>
+                    <li {if $zzza_typeid == 'lxyj'}class="am-active"{/if}>
+                        <a href="plugin.php?id=yinxingfei_zzza:yinxingfei_zzza_hall&typeid=lxyj">{lang yinxingfei_zzza:sj_lang06}</a>
+					</li>
+                    <li {if $zzza_typeid == 'alljl'}class="am-active"{/if}>
+                        <a href="plugin.php?id=yinxingfei_zzza:yinxingfei_zzza_hall&typeid=alljl">{lang yinxingfei_zzza:sj_lang07}</a>
+					</li>
+                </ul>
+            </div>
+        </header>
+		<div style="position: relative;padding: 15px;background: #fff;border-bottom: 1px solid #EAEAEA;">
+			<div style="position: relative;font-size: 12px;">
+				<div style="position: absolute;">
+					<a href="home.php?mod=space&uid={$_G['uid']}&do=profile" target="_blank"  class="zzza_touxiang" style=" width: 80px; display: block; "><!--{avatar($_G[uid],middle)}--></a>
+				</div>
+				<div style="margin-left: 90px;">
+					{if $_G['uid']}
+					<p style="margin: 0px;font-size: 14px;font-weight: bold;"><i class="am-icon-user" style="    padding-right: 5px;"></i>{$_G['username']}</p>
+					<p style="margin: 0px;">{lang yinxingfei_zzza:sj_lang29}<strong style="
+    font-size: 16px;
+    padding: 0px 3px;
+    color: #f40;
+">{$zzza_jtall}</strong>{lang yinxingfei_zzza:zzza_20}{lang yinxingfei_zzza:sj_lang30}<strong style="
+    font-size: 16px;
+    padding: 0px 3px;
+    color: #f40;
+">{$zzza_jfall}</strong>{$zzza_jfmc}</p>
+					<p style="margin: 0px;">{lang yinxingfei_zzza:sj_lang08}<strong style="
+    font-size: 16px;
+    padding: 0px 3px;
+    color: #f40;
+">{$querya['lxyj']}</strong>{lang yinxingfei_zzza:sj_lang09}<span style="padding: 0px 5px;color: #C1C1C1;">|</span>{lang yinxingfei_zzza:sj_lang10}<strong style="
+    font-size: 16px;
+    padding: 0px 3px;
+    color: #f40;
+">{$querya['jf_all']}</strong>{$zzza_jfmc}</p>
+					<p style="margin: 0px;">
+					<!--{if $zzza_time == 0}-->
+						<!--{if $zzza_tiezi4 > 0}-->				
+						
+						<a href="javascript:;" data-am-modal="{target: '#zzza-alert'}" style="
+    display: block;
+    border-radius: 5px;
+    height: 35px;
+    margin-top: 4px;
+    text-align: center;
+    width: 100px;
+    background: #FFF;
+    border: 1px solid #A2A2A2;
+    padding: 1px;
+"><i style="
+    background: #fb1515;
+    border-radius: 5px;
+    font-style: normal;
+    display: block;
+    color: #fff;
+    font-size: 14px;
+    font-weight: bold;
+    height: 31px;
+    line-height: 31px;
+">{lang yinxingfei_zzza:sj_lang11}</i></a>
+						<!--{else}-->
+						<a href="plugin.php?id=yinxingfei_zzza:mobile" style="
+    display: block;
+    border-radius: 5px;
+    height: 35px;
+    margin-top: 4px;
+    text-align: center;
+    width: 100px;
+    background: #FFF;
+    border: 1px solid #A2A2A2;
+    padding: 1px;
+"><i style="
+    background: #fb1515;
+    border-radius: 5px;
+    font-style: normal;
+    display: block;
+    color: #fff;
+    font-size: 14px;
+    font-weight: bold;
+    height: 31px;
+    line-height: 31px;
+">{lang yinxingfei_zzza:sj_lang11}</i></a>
+						<!--{/if}-->
+					<!--{else}-->
+					{lang yinxingfei_zzza:sj_lang12}<strong style="
+    font-size: 16px;
+    padding: 0px 3px;
+    color: #f40;
+">{$querya['jf_jt']}</strong>{$zzza_jfmc}
+					<!--{/if}-->
+					
+
+</p>
+					{else}
+					<p style="margin: 0px;height: 80px;line-height: 80px;font-size: 16px;padding-left: 21px;">{lang yinxingfei_zzza:sj_lang13}<a href="member.php?mod=logging&action=login" style="
+    padding: 0px 9px;
+    font-size: 20px;
+">{lang yinxingfei_zzza:sj_lang14}</a>{lang yinxingfei_zzza:sj_lang15}<a href="member.php?mod={$_G[setting][regname]}" style="
+    padding: 0px 9px;
+    font-size: 20px;
+">{lang yinxingfei_zzza:sj_lang16}</a>{lang yinxingfei_zzza:sj_lang17}</p>
+					{/if}
+				</div>
+			</div>
+		</div>
+		
+		<div style="position: relative;
+    background: #fff;
+    border-top: 1px solid #EAEAEA;
+    margin-top: 15px;">
+	<div style="
+    border-bottom: 1px solid #EAEAEA;
+        padding: 10px 15px;
+">
+<div>
+<i class="am-icon-bar-chart"></i>
+{if $zzza_typeid == 'today'}
+				{lang yinxingfei_zzza:sj_lang18}
+				{elseif $zzza_typeid == 'lxyj'}
+				{lang yinxingfei_zzza:sj_lang19}
+				{elseif $zzza_typeid == 'alljl'}
+				{lang yinxingfei_zzza:sj_lang20}
+				{/if}
+</div>
+</div>
+		<ul style="    padding: 0px;overflow:hidden;
+    margin: 0px;">{loop $ggprint $key $value}
+			<li style="
+list-style: none;
+    float: left;
+    width: 50%;
+    border-bottom: 1px solid #EAEAEA;
+    {if ($k+1)%2 != 0}border-right: 1px solid #EAEAEA;{/if}
+height: 85px;
+
+position:relative;
+">
+<div style="padding: 15px;">
+<div style="position: absolute;">
+	<a href="home.php?mod=space&amp;uid={$value['zzza_uid']}&amp;do=profile" target="_blank" style=" width:50px; display: block; " class="zzza_touxiangs"><!--{avatar($value['zzza_uid'],middle)}--></a>
+</div>
+<div style="margin-left:60px;">
+	<p style="    margin: 0px;font-size:12px;
+    padding: 0px;
+    height: 18px;
+    line-height: 18px;">{lang yinxingfei_zzza:sj_lang21}{if $value['index'] < 5}<strong style="font-size:16px;padding:0px 2px;color:#f40;">{$value['index']}</strong>{else}{$value['index']}{/if}{lang yinxingfei_zzza:sj_lang22}</p>
+	<p style="    margin: 0px;font-size:12px;
+    padding: 0px;
+    height: 18px;
+    line-height: 18px;overflow: hidden;position: relative;"><i class="am-icon-user" style="color: #666;padding-right: 5px;position: absolute;left: 0px;top: 0px;"></i><span style="padding-left: 12px;display: inline-block;">{$value['usernamec']}</span></p>
+	<p style="    margin: 0px;font-size:12px;
+    padding: 0px;
+    height: 18px;
+    line-height: 18px;">
+	{if $zzza_typeid == 'today'}
+	{lang yinxingfei_zzza:sj_lang23}{$value['jf_jt']}{$zzza_jfmc}
+	{elseif $zzza_typeid == 'lxyj'}
+	{lang yinxingfei_zzza:sj_lang24}{$value['jf_jt']}{lang yinxingfei_zzza:sj_lang09}
+	{elseif $zzza_typeid == 'alljl'}
+	{lang yinxingfei_zzza:sj_lang25}{$value['jf_jt']}{$zzza_jfmc}
+	{/if}
+	</p>
+</div>
+</div>
+</li>
+			{/loop}
+		</ul>
+		</div>
+		<div>{$multipage}</div>
+		<script src="source/plugin/yinxingfei_zzza/template/touch/js/jquery.min.js" type="text/javascript"></script>
+        <script src="source/plugin/yinxingfei_zzza/template/touch/js/amazeui.min.js"></script>
+		
+		<!--{if $zzza_tiezi4 > 0}-->
+		<div class="am-modal am-modal-alert" tabindex="-1" id="zzza-alert">
+  <div class="am-modal-dialog">
+    <div class="am-modal-hd">{lang yinxingfei_zzza:wwcrw}</div>
+    <div class="am-modal-bd">
+      {lang yinxingfei_zzza:rank21}{$zzza_tiezi4}<!--{if $zzza_lx == '1'}-->{lang yinxingfei_zzza:rank22}<!--{elseif $zzza_lx == '2'}-->{lang yinxingfei_zzza:rank222}<!--{elseif $zzza_lx == '3'}-->{lang yinxingfei_zzza:rank232}<!--{/if}-->
+    </div>
+    <div class="am-modal-footer">
+      <span class="am-modal-btn">{lang yinxingfei_zzza:sj_lang28}</span>
+    </div>
+  </div>
+</div><!--{/if}-->
+
+
+<footer data-am-widget="footer"
+          class="am-footer am-footer-default"
+           data-am-footer="{  }">
+    <div class="am-footer-miscs ">
+        <p>&copy; Comsenz Inc.</p>
+    </div>
+  </footer>
+
+    </body>
+
+</html>
