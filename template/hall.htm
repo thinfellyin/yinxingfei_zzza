@@ -1,0 +1,251 @@
+<!--{template common/header}-->
+<link rel="stylesheet" href="source/plugin/yinxingfei_zzza/static/css/hall.css" type="text/css" />
+<div class="wp zzza-page zzza-pc-ui" id="zzzaHallRoot" data-draw-url="$zzza_draw_url" data-formhash="$zzza_formhash">
+	<div class="zzza-hero zzza-old-ref-hero">
+		<div class="zzza-top-profile-card">
+			<img class="zzza-top-avatar" src="uc_server/avatar.php?uid=$zzza_uid&size=middle" alt="$zzza_username" />
+			<div class="zzza-top-profile-main">
+				<div class="zzza-top-userline"><strong>$zzza_username</strong><span><!--{if $zzza_level}-->$zzza_level[level_name]<!--{else}-->摇奖新手<!--{/if}--></span></div>
+				<div class="zzza-top-record-lines">
+					<p>今日排名：第<strong><!--{if $zzza_my_ranks[today]}-->$zzza_my_ranks[today]<!--{else}-->-<!--{/if}--></strong>位　今日获得<strong><!--{if $zzza_today_draw && $zzza_today_draw[status] == 1}-->$zzza_today_draw[award_points]<!--{else}-->0<!--{/if}--></strong>$zzza_credit_name</p>
+					<p>连续排名：第<strong><!--{if $zzza_my_ranks[streak]}-->$zzza_my_ranks[streak]<!--{else}-->-<!--{/if}--></strong>名　连续摇奖<strong><!--{if $zzza_stat}-->$zzza_stat[streak_days]<!--{else}-->0<!--{/if}--></strong>天</p>
+					<p>累计排名：第<strong><!--{if $zzza_my_ranks[total]}-->$zzza_my_ranks[total]<!--{else}-->-<!--{/if}--></strong>名　累计摇奖<strong><!--{if $zzza_stat}-->$zzza_stat[draw_count]<!--{else}-->0<!--{/if}--></strong>天，累计获得<strong><!--{if $zzza_stat}-->$zzza_stat[total_points]<!--{else}-->0<!--{/if}--></strong>$zzza_credit_name</p>
+				</div>
+			</div>
+		</div>
+
+		<div class="zzza-hero-copy-card">
+			<div class="zzza-kicker"><span>DAILY LUCKY DRAW</span>每日摇摇乐</div>
+			<h1>每天摇一摇，领取论坛积分奖励</h1>
+			<p>完成今日任务后即可参与摇奖，每个账号每天限摇一次。连续参与可提升战绩，登上风云榜。</p>
+			<div class="zzza-hero-tags">
+				<span>每日限摇一次</span>
+				<span>任务完成后领取</span>
+				<span>风云榜实时更新</span>
+			</div>
+		</div>
+
+		<div class="zzza-hero-action-card zzza-hero-action-oldref">
+			<div class="zzza-hero-stat zzza-hero-stat-primary">
+				<div class="zzza-stat-label">累计获得积分</div>
+				<div class="zzza-stat-num" id="zzzaTotalPoints"><!--{if $zzza_stat}-->$zzza_stat[total_points]<!--{else}-->0<!--{/if}--></div>
+				<div class="zzza-stat-sub">$zzza_credit_name</div>
+			</div>
+			<!--{if !$zzza_uid}-->
+				<a class="zzza-hero-draw-button zzza-hero-draw-button-login" href="member.php?mod=logging&action=login">登录参与</a>
+			<!--{else}-->
+				<button class="zzza-hero-draw-button<!--{if $zzza_today_draw && $zzza_today_draw[status] == 1}--> zzza-hero-draw-button-done<!--{elseif !$zzza_can_draw}--> zzza-hero-draw-button-wait<!--{/if}-->" id="zzzaDrawOpenButton" type="button">
+					<!--{if $zzza_today_draw && $zzza_today_draw[status] == 1}-->已摇过<!--{elseif $zzza_can_draw}-->摇一摇<!--{else}-->待完成<!--{/if}-->
+				</button>
+				<div class="zzza-hero-draw-status">
+					<!--{if $zzza_today_draw && $zzza_today_draw[status] == 1}-->今日已摇中 <strong>$zzza_today_draw[award_points]</strong> $zzza_credit_name<!--{elseif $zzza_can_draw}-->今日可参与摇奖<!--{else}-->$zzza_status_message<!--{/if}-->
+				</div>
+			<!--{/if}-->
+		</div>
+	</div>
+
+	<div class="zzza-draw-modal" id="zzzaDrawModal" style="display:none;">
+		<div class="zzza-draw-modal-mask" id="zzzaDrawModalMask"></div>
+		<div class="zzza-draw-modal-panel" role="dialog" aria-modal="true" aria-label="每日摇奖">
+			<button class="zzza-draw-modal-close" id="zzzaDrawModalClose" type="button">×</button>
+			<div class="zzza-draw-modal-head">
+				<div>
+					<div class="zzza-card-label">TODAY LUCKY DRAW</div>
+					<h2>今日摇奖</h2>
+					<p>参考旧版摇奖机体验：点击后数字滚动，停止后显示今日获得积分。</p>
+				</div>
+				<span class="zzza-card-pill"><!--{if $zzza_today_draw && $zzza_today_draw[status] == 1}-->已完成<!--{elseif $zzza_can_draw}-->可摇奖<!--{else}-->待完成<!--{/if}--></span>
+			</div>
+			<!--{if $zzza_uid}-->
+			<div class="zzza-draw-userbar">
+				<img src="uc_server/avatar.php?uid=$zzza_uid&size=small" alt="$zzza_username" />
+				<div><span>当前用户</span><strong>$zzza_username</strong></div>
+				<em>UID：$zzza_uid</em>
+			</div>
+			<div class="zzza-task-surface zzza-task-surface-modal">
+				<div class="zzza-task-panel">
+					<div class="zzza-task-title">今日任务</div>
+					<div class="zzza-task-value">已完成 $zzza_task[finished] / 需要 $zzza_task[required]</div>
+					<div class="zzza-task-desc">完成对应发帖或回帖任务后即可参与摇奖。</div>
+				</div>
+				<div class="zzza-task-remaining">
+					<span>剩余任务</span>
+					<strong>$zzza_task[remaining]</strong>
+				</div>
+			</div>
+			<div class="zzza-machine-panel zzza-machine-panel-modal">
+				<div class="zzza-machine-copy">
+					<div class="zzza-machine-kicker">LUCKY RESULT</div>
+					<h3>摇奖机</h3>
+					<p>数字停止后，即为今日获得的积分奖励。</p>
+				</div>
+				<div class="zzza-slot-wrap">
+					<div class="zzza-slot" id="zzzaSlotMachine"><span>$zzza_slot_digits[0]</span><span>$zzza_slot_digits[1]</span><span>$zzza_slot_digits[2]</span></div>
+					<div class="zzza-slot-hint">中奖积分</div>
+				</div>
+			</div>
+			<div class="zzza-action-panel zzza-action-panel-modal">
+			<!--{if $zzza_today_draw && $zzza_today_draw[status] == 1}-->
+				<div class="zzza-award-result" id="zzzaAwardResult">今日已摇中 <strong>$zzza_today_draw[award_points]</strong> $zzza_credit_name</div>
+				<button class="zzza-button zzza-button-disabled" type="button" disabled="disabled">今日已摇过</button>
+			<!--{else}-->
+				<div class="zzza-award-result" id="zzzaAwardResult">$zzza_status_message</div>
+				<button class="zzza-button<!--{if !$zzza_can_draw}--> zzza-button-disabled<!--{/if}-->" id="zzzaDrawButton" type="button"<!--{if !$zzza_can_draw}--> disabled="disabled"<!--{/if}-->>摇一摇</button>
+			<!--{/if}-->
+			</div>
+			<div class="zzza-message" id="zzzaDrawMessage"></div>
+			<!--{else}-->
+				<div class="zzza-state zzza-state-warn">请先登录后再参与每日摇摇乐。</div>
+				<a class="zzza-button zzza-button-login" href="member.php?mod=logging&action=login">立即登录</a>
+			<!--{/if}-->
+		</div>
+	</div>
+
+	<div class="zzza-old-main-layout">
+		<div class="zzza-card zzza-honor-card zzza-old-left-honor">
+			<div class="zzza-card-head">
+				<div>
+					<div class="zzza-card-label">MONTHLY HONOR</div>
+					<h2>本月风云榜</h2>
+					<p class="zzza-card-subtitle">近 $zzza_fengyun_days 天摇奖表现 TOP10</p>
+				</div>
+			</div>
+			<ul class="zzza-honor-list">
+			<!--{if $zzza_fengyun_top}-->
+				<!--{loop $zzza_fengyun_top $row}-->
+					<li>
+						<span class="zzza-honor-no"></span>
+						<img src="uc_server/avatar.php?uid=$row[uid]&size=small" alt="$row[username]" />
+						<span class="zzza-honor-user"><strong>$row[username]</strong><em>$row[draw_count] 次摇奖</em></span>
+						<b>$row[total_points]</b>
+					</li>
+				<!--{/loop}-->
+			<!--{else}-->
+				<li class="zzza-empty">暂无风云榜数据。</li>
+			<!--{/if}-->
+			</ul>
+		</div>
+
+		<div class="zzza-card zzza-old-center-board zzza-tab-board">
+			<div class="zzza-card-head zzza-old-board-head">
+				<div>
+					<div class="zzza-card-label">HONOR BOARD</div>
+					<h2>荣誉排行榜</h2>
+				</div>
+				<div class="zzza-board-tabs" id="zzzaRankTabs">
+					<button type="button" class="zzza-board-tab zzza-board-tab-active" data-rank-tab="total">总奖励排行</button>
+					<button type="button" class="zzza-board-tab" data-rank-tab="today">今日排行</button>
+					<button type="button" class="zzza-board-tab" data-rank-tab="count">次数排行</button>
+					<button type="button" class="zzza-board-tab" data-rank-tab="streak">连续排行</button>
+				</div>
+			</div>
+			<div class="zzza-rank-panels" id="zzzaRankPanels">
+				<ul class="zzza-old-main-rank-list zzza-rank-panel zzza-rank-panel-active" data-rank-panel="total">
+				<!--{if $zzza_total_top}-->
+					<!--{loop $zzza_total_top $row}-->
+						<li>
+							<img src="uc_server/avatar.php?uid=$row[uid]&size=middle" alt="$row[username]" />
+							<div class="zzza-old-rank-info"><em>荣誉名次</em><strong>$row[username]</strong><span>累计获得：<b>$row[total_points]</b> $zzza_credit_name</span></div>
+						</li>
+					<!--{/loop}-->
+				<!--{else}-->
+					<li class="zzza-empty">暂无累计数据。</li>
+				<!--{/if}-->
+				</ul>
+
+				<ul class="zzza-old-main-rank-list zzza-rank-panel" data-rank-panel="today">
+				<!--{if $zzza_today_top}-->
+					<!--{loop $zzza_today_top $row}-->
+						<li>
+							<img src="uc_server/avatar.php?uid=$row[uid]&size=middle" alt="$row[username]" />
+							<div class="zzza-old-rank-info"><em>今日名次</em><strong>$row[username]</strong><span>今日获得：<b>$row[award_points]</b> $zzza_credit_name</span></div>
+						</li>
+					<!--{/loop}-->
+				<!--{else}-->
+					<li class="zzza-empty">今天还没有人完成摇奖。</li>
+				<!--{/if}-->
+				</ul>
+
+				<ul class="zzza-old-main-rank-list zzza-rank-panel" data-rank-panel="count">
+				<!--{if $zzza_count_top}-->
+					<!--{loop $zzza_count_top $row}-->
+						<li>
+							<img src="uc_server/avatar.php?uid=$row[uid]&size=middle" alt="$row[username]" />
+							<div class="zzza-old-rank-info"><em>次数名次</em><strong>$row[username]</strong><span>累计摇奖：<b>$row[draw_count]</b> 次</span></div>
+						</li>
+					<!--{/loop}-->
+				<!--{else}-->
+					<li class="zzza-empty">暂无累计次数数据。</li>
+				<!--{/if}-->
+				</ul>
+
+				<ul class="zzza-old-main-rank-list zzza-rank-panel" data-rank-panel="streak">
+				<!--{if $zzza_streak_top}-->
+					<!--{loop $zzza_streak_top $row}-->
+						<li>
+							<img src="uc_server/avatar.php?uid=$row[uid]&size=middle" alt="$row[username]" />
+							<div class="zzza-old-rank-info"><em>连续名次</em><strong>$row[username]</strong><span>连续摇奖：<b>$row[streak_days]</b> 天</span></div>
+						</li>
+					<!--{/loop}-->
+				<!--{else}-->
+					<li class="zzza-empty">暂无连续摇奖数据。</li>
+				<!--{/if}-->
+				</ul>
+			</div>
+		</div>
+
+		<div class="zzza-card zzza-old-right-panel">
+			<div class="zzza-old-side-section zzza-old-draw-section">
+				<div class="zzza-old-draw-state">
+					<!--{if $zzza_today_draw && $zzza_today_draw[status] == 1}-->
+						<strong>已摇过</strong><span>明天再来摇奖吧！</span>
+					<!--{elseif $zzza_can_draw}-->
+						<strong>可摇奖</strong><span>今天可以参与摇奖。</span>
+					<!--{else}-->
+						<strong>待完成</strong><span>完成任务后再摇奖。</span>
+					<!--{/if}-->
+				</div>
+				<div class="zzza-old-draw-summary"><!--{if $zzza_today_draw && $zzza_today_draw[status] == 1}-->今日已摇中 <b>$zzza_today_draw[award_points]</b> $zzza_credit_name<!--{elseif $zzza_can_draw}-->请点击顶部“摇一摇”按钮开始今日摇奖<!--{else}-->$zzza_status_message<!--{/if}--></div>
+			</div>
+
+			<div class="zzza-old-side-section zzza-old-calendar-section">
+				<div class="zzza-card-head zzza-old-calendar-head">
+					<div>
+						<h2>本月摇奖记录</h2>
+						<p class="zzza-card-subtitle">$zzza_month_year 年 $zzza_month_month 月，已摇 $zzza_month_drawn_count 天</p>
+					</div>
+				</div>
+				<div class="zzza-calendar-weekdays"><span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span></div>
+				<div class="zzza-calendar">
+				<!--{loop $zzza_month_items $item}-->
+					<span class="<!--{if $item[drawn]}-->zzza-day-drawn<!--{/if}-->" title="<!--{if $item[drawn]}-->$item[award_points] $zzza_credit_name<!--{else}-->未摇奖<!--{/if}-->">$item[day]</span>
+				<!--{/loop}-->
+				</div>
+				<div class="zzza-old-calendar-summary">已经连续摇奖：<strong><!--{if $zzza_stat}-->$zzza_stat[streak_days]<!--{else}-->0<!--{/if}--></strong> 天　累计摇奖：<strong><!--{if $zzza_stat}-->$zzza_stat[draw_count]<!--{else}-->0<!--{/if}--></strong> 天</div>
+			</div>
+
+			<div class="zzza-old-side-section zzza-recent-feed zzza-recent-feed-flex">
+				<div class="zzza-recent-feed-head">
+					<strong>最近动态</strong>
+					<span>今日显示时间，昨日显示“昨天”，更早显示日期</span>
+				</div>
+				<div class="zzza-recent-feed-viewport">
+				<!--{if $zzza_recent_draws}-->
+					<ul class="zzza-recent-feed-list">
+					<!--{loop $zzza_recent_draws $row}-->
+						<li><em>$row[display_time]</em><span>$row[username]</span><strong>+$row[award_points] $zzza_credit_name</strong></li>
+					<!--{/loop}-->
+					<!--{loop $zzza_recent_draws $row}-->
+						<li aria-hidden="true"><em>$row[display_time]</em><span>$row[username]</span><strong>+$row[award_points] $zzza_credit_name</strong></li>
+					<!--{/loop}-->
+					</ul>
+				<!--{else}-->
+					<div class="zzza-recent-feed-empty">暂无最近动态。</div>
+				<!--{/if}-->
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<script src="source/plugin/yinxingfei_zzza/static/js/draw.js" type="text/javascript"></script>
+<!--{template common/footer}-->

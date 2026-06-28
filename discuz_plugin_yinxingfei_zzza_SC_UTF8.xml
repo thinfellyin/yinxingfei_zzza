@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="ISO-8859-1"?>
 <root>
 	<item id="Title"><![CDATA[Discuz! Plugin]]></item>
-	<item id="Version"><![CDATA[X2,X2.5,X3,X3.1,X3.2,F1.0]]></item>
-	<item id="Time"><![CDATA[2016-05-15 01:26]]></item>
+	<item id="Version"><![CDATA[X3,X3.1,X3.2,X3.3,X3.4,X3.5]]></item>
+	<item id="Time"><![CDATA[2026-05-28 13:10]]></item>
 	<item id="From"><![CDATA[Discuz! Board (http://localhost/gbk/)]]></item>
 	<item id="Data">
 		<item id="plugin">
@@ -10,11 +10,11 @@
 			<item id="adminid"><![CDATA[1]]></item>
 			<item id="name"><![CDATA[每日摇摇乐]]></item>
 			<item id="identifier"><![CDATA[yinxingfei_zzza]]></item>
-			<item id="description"><![CDATA[每日摇摇乐，摇摇更开心，活跃会员!]]></item>
-			<item id="datatables"><![CDATA[]]></item>
+			<item id="description"><![CDATA[每日摇摇乐重写版：每日摇奖、积分奖励、任务门槛、排行榜、连续摇奖、PC/手机提醒、后台规则管理。]]></item>
+			<item id="datatables"><![CDATA[yinxingfei_zzza_draw,yinxingfei_zzza_user_stat,yinxingfei_zzza_reward_rule,yinxingfei_zzza_level_rule,yinxingfei_zzza_admin_log]]></item>
 			<item id="directory"><![CDATA[yinxingfei_zzza/]]></item>
 			<item id="copyright"><![CDATA[尹兴飞|WWW.CGLNN.COM]]></item>
-			<item id="version"><![CDATA[6.2.5.9.6]]></item>
+			<item id="version"><![CDATA[7.0.0-rc1-fix11-demo-ui15-html-podium]]></item>
 			<item id="__modules">
 				<item id="0">
 					<item id="name"><![CDATA[mobile]]></item>
@@ -97,7 +97,20 @@
 				<item id="6">
 					<item id="name"><![CDATA[extend]]></item>
 					<item id="param"><![CDATA[]]></item>
-					<item id="menu"><![CDATA[插件扩展]]></item>
+					<item id="menu"><![CDATA[抽奖记录]]></item>
+					<item id="url"><![CDATA[]]></item>
+					<item id="type"><![CDATA[3]]></item>
+					<item id="adminid"><![CDATA[0]]></item>
+					<item id="displayorder"><![CDATA[4]]></item>
+					<item id="navtitle"><![CDATA[]]></item>
+					<item id="navicon"><![CDATA[]]></item>
+					<item id="navsubname"><![CDATA[]]></item>
+					<item id="navsuburl"><![CDATA[]]></item>
+				</item>
+				<item id="7">
+					<item id="name"><![CDATA[admin_check]]></item>
+					<item id="param"><![CDATA[]]></item>
+					<item id="menu"><![CDATA[系统自检]]></item>
 					<item id="url"><![CDATA[]]></item>
 					<item id="type"><![CDATA[3]]></item>
 					<item id="adminid"><![CDATA[0]]></item>
@@ -107,14 +120,79 @@
 					<item id="navsubname"><![CDATA[]]></item>
 					<item id="navsuburl"><![CDATA[]]></item>
 				</item>
+				<item id="8">
+					<item id="name"><![CDATA[yinxingfei_zzza_post]]></item>
+					<item id="param"><![CDATA[]]></item>
+					<item id="menu"><![CDATA[]]></item>
+					<item id="url"><![CDATA[]]></item>
+					<item id="type"><![CDATA[1]]></item>
+					<item id="adminid"><![CDATA[0]]></item>
+					<item id="displayorder"><![CDATA[0]]></item>
+					<item id="navtitle"><![CDATA[]]></item>
+					<item id="navicon"><![CDATA[]]></item>
+					<item id="navsubname"><![CDATA[]]></item>
+					<item id="navsuburl"><![CDATA[]]></item>
+				</item>
+				<item id="9">
+					<item id="name"><![CDATA[hall]]></item>
+					<item id="param"><![CDATA[]]></item>
+					<item id="menu"><![CDATA[]]></item>
+					<item id="url"><![CDATA[]]></item>
+					<item id="type"><![CDATA[1]]></item>
+					<item id="adminid"><![CDATA[0]]></item>
+					<item id="displayorder"><![CDATA[0]]></item>
+					<item id="navtitle"><![CDATA[]]></item>
+					<item id="navicon"><![CDATA[]]></item>
+					<item id="navsubname"><![CDATA[]]></item>
+					<item id="navsuburl"><![CDATA[]]></item>
+				</item>
+				<item id="10">
+					<item id="name"><![CDATA[draw]]></item>
+					<item id="param"><![CDATA[]]></item>
+					<item id="menu"><![CDATA[]]></item>
+					<item id="url"><![CDATA[]]></item>
+					<item id="type"><![CDATA[1]]></item>
+					<item id="adminid"><![CDATA[0]]></item>
+					<item id="displayorder"><![CDATA[0]]></item>
+					<item id="navtitle"><![CDATA[]]></item>
+					<item id="navicon"><![CDATA[]]></item>
+					<item id="navsubname"><![CDATA[]]></item>
+					<item id="navsuburl"><![CDATA[]]></item>
+				</item>
+				<item id="11">
+					<item id="name"><![CDATA[mobile_hall]]></item>
+					<item id="param"><![CDATA[]]></item>
+					<item id="menu"><![CDATA[]]></item>
+					<item id="url"><![CDATA[]]></item>
+					<item id="type"><![CDATA[1]]></item>
+					<item id="adminid"><![CDATA[0]]></item>
+					<item id="displayorder"><![CDATA[0]]></item>
+					<item id="navtitle"><![CDATA[]]></item>
+					<item id="navicon"><![CDATA[]]></item>
+					<item id="navsubname"><![CDATA[]]></item>
+					<item id="navsuburl"><![CDATA[]]></item>
+				</item>
+				<item id="12">
+					<item id="name"><![CDATA[admin_demo]]></item>
+					<item id="param"><![CDATA[]]></item>
+					<item id="menu"><![CDATA[演示数据]]></item>
+					<item id="url"><![CDATA[]]></item>
+					<item id="type"><![CDATA[3]]></item>
+					<item id="adminid"><![CDATA[0]]></item>
+					<item id="displayorder"><![CDATA[6]]></item>
+					<item id="navtitle"><![CDATA[]]></item>
+					<item id="navicon"><![CDATA[]]></item>
+					<item id="navsubname"><![CDATA[]]></item>
+					<item id="navsuburl"><![CDATA[]]></item>
+				</item>
 			</item>
 		</item>
-		<item id="version"><![CDATA[X2,X2.5,X3,X3.1,X3.2,F1.0]]></item>
-		<item id="var">
+		<item id="version"><![CDATA[X3,X3.1,X3.2,X3.3,X3.4,X3.5]]></item>
+						<item id="var">
 			<item id="0">
 				<item id="displayorder"><![CDATA[1]]></item>
-				<item id="title"><![CDATA[允许使用摇摇乐用户组]]></item>
-				<item id="description"><![CDATA[选中的用户组才可以参加摇摇乐！如果选择“空”则表示没有选中任何用户组！]]></item>
+				<item id="title"><![CDATA[允许参与用户组]]></item>
+				<item id="description"><![CDATA[选中的用户组才可以参与每日摇摇乐。若故意清空，则所有用户组都不可参与。]]></item>
 				<item id="variable"><![CDATA[zzza_group]]></item>
 				<item id="type"><![CDATA[groups]]></item>
 				<item id="extra"><![CDATA[]]></item>
@@ -143,8 +221,8 @@
 			</item>
 			<item id="1">
 				<item id="displayorder"><![CDATA[2]]></item>
-				<item id="title"><![CDATA[摇摇乐积分类型]]></item>
-				<item id="description"><![CDATA[]]></item>
+				<item id="title"><![CDATA[奖励积分类型]]></item>
+				<item id="description"><![CDATA[摇奖成功后发放的 Discuz 扩展积分类型。]]></item>
 				<item id="variable"><![CDATA[zzza_jifen]]></item>
 				<item id="type"><![CDATA[extcredit]]></item>
 				<item id="value"><![CDATA[2]]></item>
@@ -152,8 +230,8 @@
 			</item>
 			<item id="2">
 				<item id="displayorder"><![CDATA[3]]></item>
-				<item id="title"><![CDATA[摇摇乐任务类型]]></item>
-				<item id="description"><![CDATA[]]></item>
+				<item id="title"><![CDATA[今日任务类型]]></item>
+				<item id="description"><![CDATA[设置摇奖前需要完成的发帖/回帖任务。任务数量为 0 时关闭任务门槛。]]></item>
 				<item id="variable"><![CDATA[zzza_lx]]></item>
 				<item id="type"><![CDATA[select]]></item>
 				<item id="value"><![CDATA[3]]></item>
@@ -163,8 +241,8 @@
 			</item>
 			<item id="3">
 				<item id="displayorder"><![CDATA[4]]></item>
-				<item id="title"><![CDATA[摇摇乐任务数量]]></item>
-				<item id="description"><![CDATA[0表示关闭此功能]]></item>
+				<item id="title"><![CDATA[今日任务数量]]></item>
+				<item id="description"><![CDATA[默认 1，与旧版玩法一致；0 表示不要求任务，用户每天可直接摇奖。]]></item>
 				<item id="variable"><![CDATA[zzza_ftyj]]></item>
 				<item id="type"><![CDATA[number]]></item>
 				<item id="value"><![CDATA[1]]></item>
@@ -172,8 +250,8 @@
 			</item>
 			<item id="4">
 				<item id="displayorder"><![CDATA[5]]></item>
-				<item id="title"><![CDATA[不做任务用户组]]></item>
-				<item id="description"><![CDATA[选中的用户组，可以不用任务即可摇奖！如果选择“空”则表示没有选中任何用户组！]]></item>
+				<item id="title"><![CDATA[免任务用户组]]></item>
+				<item id="description"><![CDATA[选中的用户组可跳过今日任务直接摇奖。]]></item>
 				<item id="variable"><![CDATA[zzza_norw]]></item>
 				<item id="type"><![CDATA[groups]]></item>
 				<item id="extra"><![CDATA[]]></item>
@@ -184,33 +262,28 @@
 			<item id="5">
 				<item id="displayorder"><![CDATA[6]]></item>
 				<item id="title"><![CDATA[任务版块选择]]></item>
-				<item id="description"><![CDATA[选中的版块才可以统计任务 个数！如果选择“空”则表示没有选中任何版块！]]></item>
+				<item id="description"><![CDATA[仅统计所选版块中的主题/回复；不选择版块时按全站可见帖子统计；任务数量为 0 时此项不生效。]]></item>
 				<item id="variable"><![CDATA[zzza_bankuai]]></item>
 				<item id="type"><![CDATA[forums]]></item>
 				<item id="extra"><![CDATA[]]></item>
 				<item id="__value">
-					<item id="0"><![CDATA[2]]></item>
-					<item id="1"><![CDATA[36]]></item>
-					<item id="2"><![CDATA[37]]></item>
-					<item id="3"><![CDATA[38]]></item>
-					<item id="4"><![CDATA[39]]></item>
+					<item id="0"><![CDATA[]]></item>
 				</item>
 			</item>
 			<item id="6">
 				<item id="displayorder"><![CDATA[7]]></item>
-				<item id="title"><![CDATA[摇奖范围设置]]></item>
-				<item id="description"><![CDATA[无分段只有一个范围且概率无法控制，有分段可以更加细致的控制摇奖概率有多个分段范围，根据需要选择。]]></item>
+				<item id="title"><![CDATA[摇奖奖励模式]]></item>
+				<item id="description"><![CDATA[1=分段概率奖励，使用后台奖励规则；2=无分段随机，使用下方兜底范围。默认 1，与旧版玩法一致。]]></item>
 				<item id="variable"><![CDATA[zzza_yjfwsz]]></item>
 				<item id="type"><![CDATA[select]]></item>
 				<item id="value"><![CDATA[1]]></item>
-				<item id="extra"><![CDATA[1 = 启用有分段范围设置
-2 = 启用无分段范围设置]]></item>
+				<item id="extra"><![CDATA[1 = 分段概率奖励
+2 = 无分段随机范围]]></item>
 			</item>
 			<item id="7">
 				<item id="displayorder"><![CDATA[8]]></item>
-				<item id="title"><![CDATA[无分段摇奖范围]]></item>
-				<item id="description"><![CDATA[选择"启用无分段范围设置"时使用该设置
-例如：10,20 表示摇奖下限是10，上限是20，需要用英文输入法的逗号,隔开。]]></item>
+				<item id="title"><![CDATA[无规则兜底摇奖范围]]></item>
+				<item id="description"><![CDATA[奖励模式为 2，或分段奖励规则不可用时使用，格式：1,10。]]></item>
 				<item id="variable"><![CDATA[zzza_wfdyjfw]]></item>
 				<item id="type"><![CDATA[text]]></item>
 				<item id="value"><![CDATA[1,10]]></item>
@@ -218,8 +291,8 @@
 			</item>
 			<item id="8">
 				<item id="displayorder"><![CDATA[9]]></item>
-				<item id="title"><![CDATA[顶部文字设置]]></item>
-				<item id="description"><![CDATA[]]></item>
+				<item id="title"><![CDATA[顶部入口位置]]></item>
+				<item id="description"><![CDATA[控制用户导航区域的“每日摇摇乐”入口显示位置。]]></item>
 				<item id="variable"><![CDATA[zzza_dbwz]]></item>
 				<item id="type"><![CDATA[select]]></item>
 				<item id="value"><![CDATA[1]]></item>
@@ -231,8 +304,8 @@
 			</item>
 			<item id="9">
 				<item id="displayorder"><![CDATA[10]]></item>
-				<item id="title"><![CDATA[顶部文字内容]]></item>
-				<item id="description"><![CDATA[]]></item>
+				<item id="title"><![CDATA[顶部入口文字]]></item>
+				<item id="description"><![CDATA[用户导航入口显示文案。]]></item>
 				<item id="variable"><![CDATA[zzza_dbwznr]]></item>
 				<item id="type"><![CDATA[text]]></item>
 				<item id="value"><![CDATA[每日摇摇乐]]></item>
@@ -240,8 +313,8 @@
 			</item>
 			<item id="10">
 				<item id="displayorder"><![CDATA[11]]></item>
-				<item id="title"><![CDATA[顶部文字颜色]]></item>
-				<item id="description"><![CDATA[]]></item>
+				<item id="title"><![CDATA[顶部入口颜色]]></item>
+				<item id="description"><![CDATA[用户导航入口文字颜色。]]></item>
 				<item id="variable"><![CDATA[zzza_dbwzys]]></item>
 				<item id="type"><![CDATA[color]]></item>
 				<item id="value"><![CDATA[#333333]]></item>
@@ -249,91 +322,26 @@
 			</item>
 			<item id="11">
 				<item id="displayorder"><![CDATA[12]]></item>
-				<item id="title"><![CDATA[转盘积分字体大小]]></item>
-				<item id="description"><![CDATA[当你的积分文字太长，不能完整显示在摇奖盘上面的时候，可以尝试把字体大小改小，直接输入数字即可调整；]]></item>
-				<item id="variable"><![CDATA[zzza_jfzt]]></item>
-				<item id="type"><![CDATA[number]]></item>
-				<item id="value"><![CDATA[40]]></item>
-				<item id="extra"><![CDATA[]]></item>
-			</item>
-			<item id="12">
-				<item id="displayorder"><![CDATA[12]]></item>
-				<item id="title"><![CDATA[转盘积分字体大小]]></item>
-				<item id="description"><![CDATA[手机版]]></item>
-				<item id="variable"><![CDATA[zzza_jfzta]]></item>
-				<item id="type"><![CDATA[number]]></item>
-				<item id="value"><![CDATA[30]]></item>
-				<item id="extra"><![CDATA[]]></item>
-			</item>
-			<item id="13">
-				<item id="displayorder"><![CDATA[13]]></item>
-				<item id="title"><![CDATA[大厅广告类型]]></item>
-				<item id="description"><![CDATA[更多广告模式 请查看插件说明]]></item>
-				<item id="variable"><![CDATA[gglx]]></item>
-				<item id="type"><![CDATA[select]]></item>
-				<item id="value"><![CDATA[1]]></item>
-				<item id="extra"><![CDATA[1 = HTML自定义内容
-3 = 关闭广告]]></item>
-			</item>
-			<item id="14">
-				<item id="displayorder"><![CDATA[14]]></item>
-				<item id="title"><![CDATA[大厅广告代码]]></item>
-				<item id="description"><![CDATA[大厅广告类型 "HTML自定义内容" 时使用
-广告类型为【HTML代码】,尺寸：406 × 120]]></item>
-				<item id="variable"><![CDATA[zzza_img]]></item>
-				<item id="type"><![CDATA[textarea]]></item>
-				<item id="value"><![CDATA[<a href="http://addon.discuz.com/?@yinxingfei_zzza.plugin" target="_blank"> <img src="http://addon.discuz.com/resource/2012games.jpg" alt="摇摇乐"> </a>]]></item>
-				<item id="extra"><![CDATA[]]></item>
-			</item>
-			<item id="15">
-				<item id="displayorder"><![CDATA[15]]></item>
-				<item id="title"><![CDATA[SEO-title]]></item>
-				<item id="description"><![CDATA[摇摇乐大厅，SEO优化-title参数。]]></item>
-				<item id="variable"><![CDATA[zzza_t]]></item>
-				<item id="type"><![CDATA[text]]></item>
-				<item id="value"><![CDATA[每日摇摇乐]]></item>
-				<item id="extra"><![CDATA[]]></item>
-			</item>
-			<item id="16">
-				<item id="displayorder"><![CDATA[16]]></item>
-				<item id="title"><![CDATA[SEO-keywords]]></item>
-				<item id="description"><![CDATA[摇摇乐大厅，SEO优化-keywords参数。]]></item>
-				<item id="variable"><![CDATA[zzza_kw]]></item>
-				<item id="type"><![CDATA[text]]></item>
-				<item id="value"><![CDATA[每日摇摇乐]]></item>
-				<item id="extra"><![CDATA[]]></item>
-			</item>
-			<item id="17">
-				<item id="displayorder"><![CDATA[17]]></item>
-				<item id="title"><![CDATA[SEO-description]]></item>
-				<item id="description"><![CDATA[摇摇乐大厅，SEO优化-description参数。]]></item>
-				<item id="variable"><![CDATA[zzza_disc]]></item>
-				<item id="type"><![CDATA[text]]></item>
-				<item id="value"><![CDATA[每日摇摇乐]]></item>
-				<item id="extra"><![CDATA[]]></item>
-			</item>
-			<item id="18">
-				<item id="displayorder"><![CDATA[18]]></item>
-				<item id="title"><![CDATA[伪静态链接]]></item>
-				<item id="description"><![CDATA[如果配置了伪静态，请把新的伪静态链接填进来，否则请勿改动！]]></item>
+				<item id="title"><![CDATA[大厅链接]]></item>
+				<item id="description"><![CDATA[如配置伪静态，可填写伪静态地址；否则保持默认。]]></item>
 				<item id="variable"><![CDATA[zzza_link]]></item>
 				<item id="type"><![CDATA[text]]></item>
 				<item id="value"><![CDATA[plugin.php?id=yinxingfei_zzza:yinxingfei_zzza_hall]]></item>
 				<item id="extra"><![CDATA[]]></item>
 			</item>
-			<item id="19">
-				<item id="displayorder"><![CDATA[19]]></item>
-				<item id="title"><![CDATA[风云榜统计]]></item>
-				<item id="description"><![CDATA[风云榜统计最近多少天内的排名,输入正整数!]]></item>
+			<item id="12">
+				<item id="displayorder"><![CDATA[13]]></item>
+				<item id="title"><![CDATA[风云榜统计天数]]></item>
+				<item id="description"><![CDATA[风云榜按最近多少天的成功摇奖积分汇总。]]></item>
 				<item id="variable"><![CDATA[zzza_fyb]]></item>
 				<item id="type"><![CDATA[number]]></item>
-				<item id="value"><![CDATA[8]]></item>
+				<item id="value"><![CDATA[7]]></item>
 				<item id="extra"><![CDATA[]]></item>
 			</item>
-			<item id="20">
-				<item id="displayorder"><![CDATA[20]]></item>
-				<item id="title"><![CDATA[浮动提醒位置]]></item>
-				<item id="description"><![CDATA[电脑版]]></item>
+			<item id="13">
+				<item id="displayorder"><![CDATA[14]]></item>
+				<item id="title"><![CDATA[PC 浮动提醒位置]]></item>
+				<item id="description"><![CDATA[电脑版页面底部浮动提醒位置。]]></item>
 				<item id="variable"><![CDATA[zzza_txwz]]></item>
 				<item id="type"><![CDATA[select]]></item>
 				<item id="value"><![CDATA[2]]></item>
@@ -341,28 +349,10 @@
 2 = 右下角
 3 = 不显示]]></item>
 			</item>
-			<item id="21">
-				<item id="displayorder"><![CDATA[21]]></item>
-				<item id="title"><![CDATA[摇摇乐大厅宽度]]></item>
-				<item id="description"><![CDATA[]]></item>
-				<item id="variable"><![CDATA[dtkd]]></item>
-				<item id="type"><![CDATA[number]]></item>
-				<item id="value"><![CDATA[960]]></item>
-				<item id="extra"><![CDATA[]]></item>
-			</item>
-			<item id="22">
-				<item id="displayorder"><![CDATA[22]]></item>
-				<item id="title"><![CDATA[大厅背景颜色]]></item>
-				<item id="description"><![CDATA[使用透明背景时请输入 "transparent"]]></item>
-				<item id="variable"><![CDATA[dtbjys]]></item>
-				<item id="type"><![CDATA[color]]></item>
-				<item id="value"><![CDATA[transparent]]></item>
-				<item id="extra"><![CDATA[]]></item>
-			</item>
-			<item id="23">
-				<item id="displayorder"><![CDATA[23]]></item>
-				<item id="title"><![CDATA[浮动提醒位置]]></item>
-				<item id="description"><![CDATA[手机版]]></item>
+			<item id="14">
+				<item id="displayorder"><![CDATA[15]]></item>
+				<item id="title"><![CDATA[手机浮动提醒位置]]></item>
+				<item id="description"><![CDATA[手机版页面底部浮动提醒位置。]]></item>
 				<item id="variable"><![CDATA[zzza_txwzsj]]></item>
 				<item id="type"><![CDATA[select]]></item>
 				<item id="value"><![CDATA[2]]></item>
@@ -370,321 +360,31 @@
 2 = 右下角
 3 = 不显示]]></item>
 			</item>
-			<item id="24">
-				<item id="displayorder"><![CDATA[24]]></item>
-				<item id="title"><![CDATA[未登录是否显示]]></item>
-				<item id="description"><![CDATA[手机版浮动提醒“摇”]]></item>
+			<item id="15">
+				<item id="displayorder"><![CDATA[16]]></item>
+				<item id="title"><![CDATA[手机未登录提醒]]></item>
+				<item id="description"><![CDATA[手机端未登录用户是否显示浮动提醒。]]></item>
 				<item id="variable"><![CDATA[zzza_wdlxs]]></item>
 				<item id="type"><![CDATA[select]]></item>
 				<item id="value"><![CDATA[1]]></item>
 				<item id="extra"><![CDATA[1 = 显示
 2 = 隐藏]]></item>
 			</item>
-		</item>
-		<item id="language">
-			<item id="scriptlang">
-				<item id="mycron"><![CDATA[每日摇摇乐数据更新]]></item>
-				<item id="zzza"><![CDATA[今天您已经摇过奖，请明天再试！]]></item>
-				<item id="zzza1"><![CDATA[您今日发帖数量必须大于或等于]]></item>
-				<item id="zzza2"><![CDATA[才能进行今天的摇一摇]]></item>
-				<item id="zzza3"><![CDATA[失败！您今天的发帖量为]]></item>
-				<item id="zzza4"><![CDATA[失败！系统检测到您非法，您进入黑名单，联系管理员解除]]></item>
-				<item id="zzza5"><![CDATA[失败！请登陆，禁止访问，系统检测到您进入黑名单，联系管理员解除]]></item>
-				<item id="h1"><![CDATA[异常处理操作&nbsp;&nbsp;&nbsp;<font color =red>单选操作，一次只能选择一个“是”进行操作！</font>]]></item>
-				<item id="h2"><![CDATA[【超级修复，操作不可逆，清空所有数据，然后修复】安装后出现Discuz! Database Error等字样的时候]]></item>
-				<item id="h3"><![CDATA[发现每日摇摇乐大厅出现空用户名排行的时候，清理数据库表垃圾]]></item>
-				<item id="h4"><![CDATA[提交]]></item>
-				<item id="h5"><![CDATA[数据管理操作(zzza格式的备份文件)]]></item>
-				<item id="h6"><![CDATA[上传恢复数据文件(如果已经备份过在服务器目录，直接选择2提交恢复)]]></item>
-				<item id="h7"><![CDATA[选择备份数据文件或方式(网站开启了GZIP压缩的话，不能选择第一项，否则失败)]]></item>
-				<item id="h8"><![CDATA[编辑用户数据]]></item>
-				<item id="h9"><![CDATA[输入用户昵称]]></item>
-				<item id="h10"><![CDATA[用户不存在，请重新输入]]></item>
-				<item id="h11"><![CDATA[该用户从未摇一摇，不能进行编辑]]></item>
-				<item id="h12"><![CDATA[当天摇一摇奖励]]></item>
-				<item id="h13"><![CDATA[摇一摇总奖励]]></item>
-				<item id="h14"><![CDATA[摇一摇总次数]]></item>
-				<item id="h15"><![CDATA[用户摇一摇数据修改成功]]></item>
-				<item id="h16"><![CDATA[是否加入黑名单]]></item>
-				<item id="dl"><![CDATA[提交备份]]></item>
-				<item id="dl1"><![CDATA[下载]]></item>
-				<item id="up"><![CDATA[1、上传本地备份文件并恢复数据]]></item>
-				<item id="up1"><![CDATA[数据恢复成功]]></item>
-				<item id="up13"><![CDATA[2、恢复已经保存在服务器的备份]]></item>
-				<item id="up2"><![CDATA[数据垃圾清理成功！]]></item>
-				<item id="wj"><![CDATA[文件类型到本地电脑]]></item>
-				<item id="cgbf"><![CDATA[成功备份到服务器./data/zzza_backup/目录]]></item>
-				<item id="wj1"><![CDATA[保存在服务器./data/zzza_backup/目录]]></item>
-				<item id="h19"><![CDATA[清空黑名单会员的所有数据]]></item>
-				<item id="h20"><![CDATA[恢复误入黑名单会员数据，且重新进行当日摇摇乐数据重建]]></item>
-				<item id="h17"><![CDATA[请求错误，只能单选，不能多选！]]></item>
-				<item id="h18"><![CDATA[多次处理异常可能会产生用户名称为“0”的数据表垃圾，可选择此项清理]]></item>
-				<item id="hmd1"><![CDATA[黑名单列表]]></item>
-				<item id="bmd1"><![CDATA[会员摇一摇总记录]]></item>
-				<item id="list_t1"><![CDATA[会员名（UID）]]></item>
-				<item id="list_t2"><![CDATA[摇一摇总奖励]]></item>
-				<item id="list_t3"><![CDATA[摇一摇总次数]]></item>
-				<item id="list_t4"><![CDATA[最后摇一摇时间]]></item>
-				<item id="list_t5"><![CDATA[当天奖励]]></item>
-				<item id="jl1"><![CDATA[特殊奖励设置]]></item>
-				<item id="jl2"><![CDATA[删除]]></item>
-				<item id="jl3"><![CDATA[当日排名]]></item>
-				<item id="jl4"><![CDATA[奖励积分extcredits代码（积分代码<a href="admin.php?action=setting&operation=credits">点击这里查看</a>）]]></item>
-				<item id="jl5"><![CDATA[奖励数值]]></item>
-				<item id="jl6"><![CDATA[增加]]></item>
-				<item id="jl7"><![CDATA[提交更改]]></item>
-				<item id="jl8"><![CDATA[修改成功]]></item>
-				<item id="jl10"><![CDATA[不能为空]]></item>
-				<item id="jl11"><![CDATA[不能重复设置，请检查]]></item>
-				<item id="jl12"><![CDATA[不能为0或者负数]]></item>
-				<item id="jl13"><![CDATA[只能给前三名会员奖励，设置超出范围！]]></item>
-				<item id="yw"><![CDATA[摇一摇范围设置]]></item>
-				<item id="yw1"><![CDATA[删除]]></item>
-				<item id="yw2"><![CDATA[分段序号]]></item>
-				<item id="yw3"><![CDATA[摇一摇范围]]></item>
-				<item id="yw4"><![CDATA[获得概率<font color=red>(每段可以独立设置100以内的整数)</font>]]></item>
-				<item id="yw5"><![CDATA[增加]]></item>
-				<item id="jl22"><![CDATA[注意检查范围参数，请从小到大顺序填写]]></item>
-				<item id="ren"><![CDATA[%]]></item>
-				<item id="zzzajlsz"><![CDATA[【系统消息】<br>]]></item>
-				<item id="zzzajlsz1"><![CDATA[您昨天摇一摇奖励排名<font color=red size=3>第]]></item>
-				<item id="zzzajlsz3"><![CDATA[名]]></item>
-				<item id="zzzajlsz2"><![CDATA[</font>系统奖励]]></item>
-				<item id="rw1"><![CDATA[【每日摇摇乐公告】亲爱的：]]></item>
-				<item id="123time"><![CDATA[您在]]></item>
-				<item id="nian"><![CDATA[年]]></item>
-				<item id="yue"><![CDATA[月]]></item>
-				<item id="ri"><![CDATA[日]]></item>
-				<item id="rw2"><![CDATA[，您摇摇乐排名第]]></item>
-				<item id="rw3"><![CDATA[名，系统奖励您]]></item>
-				<item id="name"><![CDATA[摇摇乐]]></item>
-				<item id="x"><![CDATA[文件名称含有非法字符！]]></item>
-				<item id="x1"><![CDATA[文件权限不可写，请检查！]]></item>
-				<item id="x2"><![CDATA[备份成功]]></item>
-				<item id="x3"><![CDATA[备份文件不存在！]]></item>
-				<item id="x4"><![CDATA[还原成功！]]></item>
-				<item id="x5"><![CDATA[每日摇摇乐数据备份]]></item>
-				<item id="x6"><![CDATA[备份文件名称]]></item>
-				<item id="x7"><![CDATA[储存在 ]]></item>
-				<item id="x8"><![CDATA[ 下的文件名]]></item>
-				<item id="x9"><![CDATA[开始备份]]></item>
-				<item id="x10"><![CDATA[每日摇摇乐数据还原]]></item>
-				<item id="x11"><![CDATA[历史备份文件: ]]></item>
-				<item id="x12"><![CDATA[开始还原]]></item>
-				<item id="x13"><![CDATA[系统检查，您还没有备份文件！]]></item>
-				<item id="shuoming1"><![CDATA[<li>请访问:<strong><a href="http://app.yinxingfei.com" target="_blank">http://app.yinxingfei.com</a></strong>,获取更多使用方法!关注最新开发动态</li><li>加入<strong>每日摇摇乐官方QQ群:187204948</strong>(申请信息:每日摇摇乐),获取最新动态!</li>]]></item>
-				<item id="tips"><![CDATA[设置教程与说明]]></item>
-				<item id="nofd"><![CDATA[分段范围设置已关闭，如果需要使用请从设置里面开启！]]></item>
-				<item id="message_return"><![CDATA[点击返回]]></item>
-				<item id="zzzatime"><![CDATA[时间]]></item>
-				<item id="zzzatiezi"><![CDATA[帖子]]></item>
-				<item id="zzzaisopen"><![CDATA[每日摇摇乐正在升级维护中！]]></item>
-				<item id="zuidijifen"><![CDATA[最低范围]]></item>
-				<item id="rwbzu"><![CDATA[您还没完成认为哦,请返回查看!]]></item>
-				<item id="ffqq"><![CDATA[请求来路不明,请返回!]]></item>
-				<item id="fybgx"><![CDATA[成功更新风云榜数据!</br>点击下面链接进入每日摇摇乐]]></item>
-				<item id="zzzah"><![CDATA[点]]></item>
-				<item id="zzzaf"><![CDATA[分]]></item>
-				<item id="zzzam"><![CDATA[秒]]></item>
-				<item id="yyea"><![CDATA[摇摇乐]]></item>
-				<item id="jia"><![CDATA[级]]></item>
-				<item id="djtsa"><![CDATA[参数值 = (累积摇奖次 + 累积奖励)/10]]></item>
-				<item id="yyldjcs"><![CDATA[摇摇乐等级参数]]></item>
-				<item id="djaa"><![CDATA[等级]]></item>
-				<item id="xxcsa"><![CDATA[下限参数]]></item>
-				<item id="sxcsa"><![CDATA[上限参数]]></item>
-				<item id="wqssssaa"><![CDATA[您所在用户组无法进行摇摇乐,请您联系网站管理员!]]></item>
-				<item id="hmwcewaa"><![CDATA[还没完成任务哦!]]></item>
-				<item id="glszcsaa"><![CDATA[获得概率<font color=red>(设置100以内的整数,所有分段概率总和不能超过100)</font>]]></item>
-				<item id="jl_aa"><![CDATA[每日摇摇乐奖励]]></item>
-				<item id="jl_bb"><![CDATA[每日摇摇乐]]></item>
-				<item id="jl_cc"><![CDATA[进入每日摇摇乐大厅,完成任务摇奖即可获得奖励]]></item>
-				<item id="tz_1"><![CDATA[扩展安装失败 , 已存在相同标识]]></item>
-				<item id="tz_2"><![CDATA[的扩展]]></item>
-				<item id="tz_3"><![CDATA[扩展安装成功]]></item>
-				<item id="tz_4"><![CDATA[扩展关闭成功]]></item>
-				<item id="tz_5"><![CDATA[扩展卸载成功]]></item>
-				<item id="tz_6"><![CDATA[扩展开启成功]]></item>
-				<item id="tz_7"><![CDATA[扩展未开启]]></item>
-				<item id="tz_8"><![CDATA[已开启的扩展]]></item>
-				<item id="tz_9"><![CDATA[说明：]]></item>
-				<item id="tz_10"><![CDATA[版本]]></item>
-				<item id="tz_11"><![CDATA[作者]]></item>
-				<item id="tz_12"><![CDATA[标识]]></item>
-				<item id="tz_13"><![CDATA[关闭]]></item>
-				<item id="tz_14"><![CDATA[卸载]]></item>
-				<item id="tz_15"><![CDATA[未启用的扩展]]></item>
-				<item id="tz_16"><![CDATA[未安装的扩展]]></item>
-				<item id="tz_17"><![CDATA[开启]]></item>
-				<item id="tz_18"><![CDATA[安装]]></item>
+			<item id="16">
+				<item id="displayorder"><![CDATA[17]]></item>
+				<item id="title"><![CDATA[调试日志开关]]></item>
+				<item id="description"><![CDATA[生产环境建议关闭。排查抽奖、积分、后台补偿/作废问题时可临时开启，日志写入 data/log/yinxingfei_zzza.log。]]></item>
+				<item id="variable"><![CDATA[zzza_debug_log]]></item>
+				<item id="type"><![CDATA[select]]></item>
+				<item id="value"><![CDATA[0]]></item>
+				<item id="extra"><![CDATA[0 = 关闭
+1 = 开启]]></item>
 			</item>
-			<item id="templatelang">
-				<item id="a"><![CDATA[您已经累积获得奖励：]]></item>
-				<item id="b"><![CDATA[您今天的摇一摇领]]></item>
-				<item id="c"><![CDATA[的机会已用完，请明天再试！]]></item>
-				<item id="f"><![CDATA[功能正在升级，请稍候再试！]]></item>
-				<item id="d"><![CDATA[腾讯]]></item>
-				<item id="e"><![CDATA[点击打开]]></item>
-				<item id="off"><![CDATA[点击关闭]]></item>
-				<item id="zzza_jthd"><![CDATA[人品大爆发啊，今天摇一摇获得：]]></item>
-				<item id="ljcj_a"><![CDATA[您已经累计抽奖：]]></item>
-				<item id="ljcj_b"><![CDATA[次]]></item>
-				<item id="zzza_1"><![CDATA[今日排行榜]]></item>
-				<item id="zzza_2"><![CDATA[累积奖励排行榜]]></item>
-				<item id="zzza_3"><![CDATA[累积次数排行榜]]></item>
-				<item id="zzza_4"><![CDATA[本周前三排名]]></item>
-				<item id="zzza_5"><![CDATA[第]]></item>
-				<item id="zzza_6"><![CDATA[名]]></item>
-				<item id="zzza_7"><![CDATA[用户名：]]></item>
-				<item id="zzza_8"><![CDATA[今日摇出：]]></item>
-				<item id="zzza_9"><![CDATA[累积摇出：]]></item>
-				<item id="zzza_10"><![CDATA[累积摇一摇：]]></item>
-				<item id="zzza_11"><![CDATA[次]]></item>
-				<item id="zzza_12"><![CDATA[正在建设中....]]></item>
-				<item id="zzza_13"><![CDATA[风云榜(最近]]></item>
-				<item id="zzza_133"><![CDATA[天)]]></item>
-				<item id="zzza_14"><![CDATA[CG驿站]]></item>
-				<item id="zzza_15"><![CDATA[出品]]></item>
-				<item id="zzza_16"><![CDATA[摇摇乐]]></item>
-				<item id="zzza_17"><![CDATA[点击进入]]></item>
-				<item id="zzza_18"><![CDATA[进入每日摇摇乐PK大厅吧：]]></item>
-				<item id="zzza_19"><![CDATA[今天已摇摇乐:]]></item>
-				<item id="zzza_21"><![CDATA[您是今天第]]></item>
-				<item id="zzza_23"><![CDATA[大家已累积摇出]]></item>
-				<item id="zzza_20"><![CDATA[人]]></item>
-				<item id="zzza_22"><![CDATA[位摇一摇的人]]></item>
-				<item id="zzza_25"><![CDATA[您今天摇出:]]></item>
-				<item id="zzza_24"><![CDATA[名]]></item>
-				<item id="rank1"><![CDATA[亲爱的,&nbsp;]]></item>
-				<item id="rank3"><![CDATA[今天您还没摇一摇哦]]></item>
-				<item id="rank4"><![CDATA[摇啊摇，赶快摇吧]]></item>
-				<item id="rank5"><![CDATA[今天任务发或回复]]></item>
-				<item id="rank6"><![CDATA[个帖哦]]></item>
-				<item id="rank7"><![CDATA[赶快注册或者登陆吧，一起来摇摇乐！]]></item>
-				<item id="rank8"><![CDATA[本]]></item>
-				<item id="rank9"><![CDATA[上]]></item>
-				<item id="rank10"><![CDATA[星期一]]></item>
-				<item id="rank11"><![CDATA[星期二]]></item>
-				<item id="rank12"><![CDATA[星期三]]></item>
-				<item id="rank13"><![CDATA[星期四]]></item>
-				<item id="rank14"><![CDATA[星期五]]></item>
-				<item id="rank15"><![CDATA[星期六]]></item>
-				<item id="rank16"><![CDATA[星期天]]></item>
-				<item id="rank17"><![CDATA[发或回复]]></item>
-				<item id="rank18"><![CDATA[个贴才能摇一摇]]></item>
-				<item id="rank19"><![CDATA[明天记得来摇一摇哦]]></item>
-				<item id="rank20"><![CDATA[任务已完成 , 快摇一摇吧!]]></item>
-				<item id="rank21"><![CDATA[还需发]]></item>
-				<item id="rank22"><![CDATA[个主题]]></item>
-				<item id="rank222"><![CDATA[个回复]]></item>
-				<item id="rank232"><![CDATA[个主题或回复]]></item>
-				<item id="rank23"><![CDATA[赶快摇摇乐]]></item>
-				<item id="rank24"><![CDATA[明天记得来哦]]></item>
-				<item id="banquan"><![CDATA[<p>Powered by&nbsp;<a href="http://www.sheng.so" target="_blank">省点SO</a>&nbsp;版权所有</p>]]></item>
-				<item id="rank25"><![CDATA[你所在用户组已被管理员禁止摇摇乐!]]></item>
-				<item id="rank27"><![CDATA[,排名:]]></item>
-				<item id="rank28"><![CDATA[累积摇奖:]]></item>
-				<item id="rank29"><![CDATA[次,排名:]]></item>
-				<item id="rank30"><![CDATA[累积获得:]]></item>
-				<item id="zzzam1"><![CDATA[天,排名:]]></item>
-				<item id="zzzam2"><![CDATA[累积天数排行榜]]></item>
-				<item id="zzzam3"><![CDATA[连续天数排行榜]]></item>
-				<item id="zzzam4"><![CDATA[天]]></item>
-				<item id="zzzam5"><![CDATA[连续摇奖]]></item>
-				<item id="zzzam6"><![CDATA[进入查看今天任务]]></item>
-				<item id="zzzam7"><![CDATA[赶快点击进入]]></item>
-				<item id="zzzam8"><![CDATA[本月摇奖记录]]></item>
-				<item id="zzzam8888"><![CDATA[摇一摇吧]]></item>
-				<item id="zzzam9"><![CDATA[年]]></item>
-				<item id="zzzam10"><![CDATA[月]]></item>
-				<item id="zzzam11"><![CDATA[日]]></item>
-				<item id="zzzam12"><![CDATA[一]]></item>
-				<item id="zzzam13"><![CDATA[二]]></item>
-				<item id="zzzam14"><![CDATA[三]]></item>
-				<item id="zzzam15"><![CDATA[四]]></item>
-				<item id="zzzam16"><![CDATA[五]]></item>
-				<item id="zzzam17"><![CDATA[六]]></item>
-				<item id="zzzam18"><![CDATA[恭喜您全站第一个人于]]></item>
-				<item id="zzzam19"><![CDATA[进行摇奖,并获得]]></item>
-				<item id="zzzam20"><![CDATA[恭喜您全站第]]></item>
-				<item id="zzzam21"><![CDATA[个人于]]></item>
-				<item id="zzzam22"><![CDATA[已经连续摇奖：]]></item>
-				<item id="zzzam23"><![CDATA[累计摇奖：]]></item>
-				<item id="zzzamrili"><![CDATA[日历]]></item>
-				<item id="ji"><![CDATA[级]]></item>
-				<item id="jrpmd"><![CDATA[今日排名: 第]]></item>
-				<item id="wyyyhd"><![CDATA[位摇一摇 获得]]></item>
-				<item id="dpm"><![CDATA[ ,排名]]></item>
-				<item id="jtnhmyyypyaygkyb"><![CDATA[今天您还没摇一摇哦,摇啊摇，赶快摇吧]]></item>
-				<item id="lxpmd"><![CDATA[连续排名:  第]]></item>
-				<item id="mlxyj"><![CDATA[名 , 连续摇奖]]></item>
-				<item id="tian"><![CDATA[天]]></item>
-				<item id="ljpmd"><![CDATA[累积排名:  第]]></item>
-				<item id="mljyj"><![CDATA[名 , 累积摇奖]]></item>
-				<item id="tljhd"><![CDATA[天 , 累积获得]]></item>
-				<item id="dddddddd"><![CDATA[ , 第]]></item>
-				<item id="tfyb"><![CDATA[天风云榜]]></item>
-				<item id="hmwcyyrwo"><![CDATA[还没完成摇一摇任务哦]]></item>
-				<item id="wwcrw"><![CDATA[未完成任务]]></item>
-				<item id="kyyjl"><![CDATA[可以摇奖]]></item>
-				<item id="yjygmtzlkkb"><![CDATA[已经摇过，明天再来看看吧]]></item>
-				<item id="yjyg"><![CDATA[已经摇过]]></item>
-				<item id="qxdlzhhzczh"><![CDATA[请先登录账号或者注册账号]]></item>
-				<item id="yjtjm"><![CDATA[摇奖条件：]]></item>
-				<item id="zzdbk"><![CDATA[在指定版块]]></item>
-				<item id="nbspaaa"><![CDATA[&nbsp;]]></item>
-				<item id="ckbkw"><![CDATA[查看版块?]]></item>
-				<item id="rwywckyjb"><![CDATA[任务已完成,快摇奖吧!]]></item>
-				<item id="mtzlyjbg"><![CDATA[明天再来摇奖吧!]]></item>
-				<item id="yxbkzrwcyyo"><![CDATA[以下版块做任务才有用哦]]></item>
-				<item id="djgba"><![CDATA[点击关闭]]></item>
-				<item id="nyljyja"><![CDATA[您已经累计抽奖：]]></item>
-				<item id="tljyhhhha"><![CDATA[天，累积获得奖励：]]></item>
-				<item id="gxnhda"><![CDATA[恭喜您获得]]></item>
-				<item id="jlmtjdaa"><![CDATA[奖励，明天记得再来摇摇乐哦！]]></item>
-				<item id="zjlphb"><![CDATA[总奖励排行榜]]></item>
-				<item id="jryyya"><![CDATA[今日已摇一摇]]></item>
-				<item id="rljyca"><![CDATA[人 累积摇出]]></item>
-				<item id="hmsjjo"><![CDATA[还没有数据哦!]]></item>
-				<item id="yhmma"><![CDATA[用户名:]]></item>
-				<item id="dyyldjma"><![CDATA[,摇一摇等级:]]></item>
-				<item id="lxyjma"><![CDATA[连续摇奖：]]></item>
-				<item id="jrycma"><![CDATA[今日摇出：]]></item>
-				<item id="ljhdma"><![CDATA[累积获得：]]></item>
-				<item id="sj_lang01"><![CDATA[摇]]></item>
-				<item id="sj_lang02"><![CDATA[每日摇摇乐大厅]]></item>
-				<item id="sj_lang03"><![CDATA[切换]]></item>
-				<item id="sj_lang04"><![CDATA[排行榜]]></item>
-				<item id="sj_lang05"><![CDATA[今日排行榜]]></item>
-				<item id="sj_lang06"><![CDATA[连续天数排行榜]]></item>
-				<item id="sj_lang07"><![CDATA[总奖励排行榜]]></item>
-				<item id="sj_lang08"><![CDATA[连续摇奖]]></item>
-				<item id="sj_lang09"><![CDATA[天]]></item>
-				<item id="sj_lang10"><![CDATA[累积获得]]></item>
-				<item id="sj_lang11"><![CDATA[进入摇摇乐]]></item>
-				<item id="sj_lang12"><![CDATA[已经摇过,今日获得]]></item>
-				<item id="sj_lang13"><![CDATA[请]]></item>
-				<item id="sj_lang14"><![CDATA[登录]]></item>
-				<item id="sj_lang15"><![CDATA[或]]></item>
-				<item id="sj_lang16"><![CDATA[注册]]></item>
-				<item id="sj_lang17"><![CDATA[后摇奖!]]></item>
-				<item id="sj_lang18"><![CDATA[今日排行榜]]></item>
-				<item id="sj_lang19"><![CDATA[连续天数排行榜]]></item>
-				<item id="sj_lang20"><![CDATA[总奖励排行榜]]></item>
-				<item id="sj_lang21"><![CDATA[第]]></item>
-				<item id="sj_lang22"><![CDATA[名]]></item>
-				<item id="sj_lang23"><![CDATA[摇出]]></item>
-				<item id="sj_lang24"><![CDATA[连续]]></item>
-				<item id="sj_lang25"><![CDATA[累积]]></item>
-				<item id="sj_lang26"><![CDATA[每日摇摇乐转盘]]></item>
-				<item id="sj_lang27"><![CDATA[今日获得：]]></item>
-				<item id="sj_lang28"><![CDATA[确定]]></item>
-				<item id="sj_lang29"><![CDATA[今日摇摇乐]]></item>
-				<item id="sj_lang30"><![CDATA[，大家共摇出]]></item>
-			</item>
+
 		</item>
-		<item id="installfile"><![CDATA[install.php]]></item>
+<item id="installfile"><![CDATA[install.php]]></item>
 		<item id="uninstallfile"><![CDATA[uninstall.php]]></item>
+		<item id="upgradefile"><![CDATA[upgrade.php]]></item>
 		<item id="license"><![CDATA[[size=3][list][align=left][*]1、请支持免费插件，请勿修改版权信息；[*]2、[color=#ff0000][b]每日摇摇乐唯一官网:[url=http://app.yinxingfei.com/]http://app.yinxingfei.com/[/url][/b][/color]；[*]3、摇摇乐交流与技术QQ群：187204948；[*]4、商业定制与技术支持请联系QQ：327220053 尹兴飞；[/align][/list][/size]]]></item>
     		<item id="intro"><![CDATA[每日摇一摇，活跃网站]]></item>
 	</item>

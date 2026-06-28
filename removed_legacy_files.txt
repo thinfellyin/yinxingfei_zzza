@@ -1,0 +1,15 @@
+# P5 第二步清理的旧版残留文件/目录
+# 如果使用增量包覆盖旧目录，需要手动删除以下路径；完整包中已经不包含这些旧文件。
+
+cron/cron_zzza_jl.php
+extend/sjbf/
+zzza_db.php
+yinxingfei_zzza_css/
+yinxingfei_zzza_js/
+yinxingfei_zzza_img/
+template/touch/
+template/list_view/
+template/yinxingfei_zzza_hall.htm
+template/yinxingfei_zzza_rili_nav.htm
+template/yinxingfei_zzza_tixing.htm
+template/yinxingfei_zzza_zp.htm
